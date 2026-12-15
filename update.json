@@ -1,1 +1,7 @@
-{"versionName":"1.5.9","versionCode":79,"apkUrl":"https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.5.9/wangchuan-1.5.9.apk","changelog":"通知图标统一W、DOH八家内置与故障转移、jar源详情兼容修复、详情失败原因提示","force":false}
+{
+  "versionName": "1.5.10",
+  "versionCode": 80,
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.5.10/wangchuan-1.5.10.apk",
+  "changelog": "忘川 1.5.10 更新",
+  "force": false
+}
