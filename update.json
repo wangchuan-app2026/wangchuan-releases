@@ -1,7 +1,1 @@
-{
-  "versionName": "1.5.10",
-  "versionCode": 80,
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.5.10/wangchuan-1.5.10.apk",
-  "changelog": "忘川 1.5.10 更新",
-  "force": false
-}
+{"versionName":"1.6.0","versionCode":81,"apkUrl":"https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.6.0/wangchuan-1.6.0.apk","changelog":"忘川 1.6.0 更新：新增浏览器验证，被拦截的源可手动完成验证后继续使用","force":false,"size":45853571,"md5":"4d96bd98e412850661c06c6faa14ab34"}
