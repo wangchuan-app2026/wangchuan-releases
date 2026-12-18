@@ -1,1 +1,9 @@
-{"versionName":"1.6.1","versionCode":82,"apkUrl":"https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.6.1/_1.6.1_arm64.apk","changelog":"忘川 1.6.1 更新：新增花式弹幕、弹幕热力图、渐变弹幕，花式占比可调","force":false,"size":45882178,"md5":"13b2db198a1e40af9189993ab3917bce"}
+{
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.6.3/wangchuan-1.6.3.apk",
+  "changelog": "忘川 1.6.3 更新：新增媒体徽章（播放页/资源卡显示 4K、HDR、杜比、编码、声道等）；弹幕新增渐变/彩色占比、间距、粗细、密度、合并×N、类型过滤与屏蔽词，设置页补齐弹幕面板；修复 WAF 验证误弹、弹幕设置即时生效、DOH 自动回退",
+  "force": false,
+  "md5": "517c626f265057be1064c0e44ddfeca7",
+  "size": 45935432,
+  "versionCode": 84,
+  "versionName": "1.6.3"
+}
