@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.6.3/wangchuan-1.6.3.apk",
-  "changelog": "忘川 1.6.3 更新：新增媒体徽章（播放页/资源卡显示 4K、HDR、杜比、编码、声道等）；弹幕新增渐变/彩色占比、间距、粗细、密度、合并×N、类型过滤与屏蔽词，设置页补齐弹幕面板；修复 WAF 验证误弹、弹幕设置即时生效、DOH 自动回退",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.2/wangchuan-1.7.2.apk",
+  "changelog": "忘川 1.7.2 更新：电视版（手机电视同包，遥控器全操作，扫码推送导入订阅与 py 源）；支持 32 位电视/盒子；AI 字幕翻译、手机与电视同步+网页遥控、音视频特效、字幕聚合搜索、睡眠定时/跳过静音/解码器选择；直接播放开关、底部 tab 可隐藏、复制播放链接；电视焦点与封面显示优化；手机直播支持投屏；媒体徽章支持远程徽章包",
   "force": false,
-  "md5": "517c626f265057be1064c0e44ddfeca7",
-  "size": 45935432,
-  "versionCode": 84,
-  "versionName": "1.6.3"
+  "md5": "9e7d1ac2a44b7bfa190673c6da653bf5",
+  "size": 72380411,
+  "versionCode": 92,
+  "versionName": "1.7.2"
 }
