@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.2/wangchuan-1.7.2.apk",
-  "changelog": "忘川 1.7.2 更新：新增电视版（手机电视同包，遥控器全操作，扫码推送导入订阅与 py 源）；支持 32 位电视/盒子；AI 字幕翻译、手机与电视同步+网页遥控、音视频特效、字幕聚合搜索、睡眠定时/跳过静音/解码器选择；直接播放开关、底部 tab 可隐藏、本地 py 源排序启停、复制播放链接；电视焦点、封面显示与弹窗选择优化；手机直播支持投屏；媒体徽章支持远程徽章包",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.3/wangchuan-1.7.3.apk",
+  "changelog": "1.7.3 更新：\n1. 修复电视版搜索入口漏进手机版页面的问题：所有搜索入口（首页搜索、长按搜同名、记录、追剧、详情相关）统一走电视版搜索页（两列大卡+遥控焦点），遥控器可正常移动选择。\n2. 「关于」页面显示内部版本号（如 1.7.3 (94)），手机与电视两端一致。",
   "force": false,
-  "md5": "985584ccf02977317334b611ef72d7bd",
-  "size": 72380411,
-  "versionCode": 93,
-  "versionName": "1.7.2"
+  "md5": "c796ff49c2baef8b60fc8f39ecf75e5b",
+  "size": 72327112,
+  "versionCode": 94,
+  "versionName": "1.7.3"
 }
