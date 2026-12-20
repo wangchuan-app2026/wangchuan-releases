@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.6/wangchuan-1.7.6.apk",
-  "changelog": "1.7.6 更新：\n修复漫画续看、站点置顶/排序、电视启动默认页面等设置记不住的问题（存储键未注册导致读不到）。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.7/wangchuan-1.7.7.apk",
+  "changelog": "1.7.7 更新：\n1. 支持 CMS websites 订阅格式整条导入，JSON/XML 型采集站均可解析。\n2. 电视搜索按新版式重做：遥控键盘、历史/电视榜/电影榜、输入联想，结果页来源筛选加五列海报卡。\n3. 修复电视版选择项默认位置没有高光的问题。\n4. 修复字幕搜索设置重启后记不住的问题。",
   "force": false,
-  "md5": "657c09d021eecbed1c153b2dc512e8cf",
-  "size": 72336373,
-  "versionCode": 97,
-  "versionName": "1.7.6"
+  "md5": "94d45105defc74e3dc8f20f4f36efa82",
+  "size": 72339377,
+  "versionCode": 98,
+  "versionName": "1.7.7"
 }
