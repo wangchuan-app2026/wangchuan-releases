@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.4/wangchuan-1.7.4.apk",
-  "changelog": "1.7.4 更新：\n1. 直接播放补齐全部入口：开启「直接播放不进详情页」后，记录、追剧、跨订阅重开等入口点片也直接起播；长按仍可进详情。\n2. 配置管理新增「置顶」和 py 文件夹「刷新」：长按选中一条源进入管理模式，可一键置顶；py 文件夹合集可刷新重扫原文件夹，新增的 py 自动进来。\n3. 电视搜索结果改为两列横版卡（海报在左、标题在右），一屏能看多行。\n4. 在线更新下载加加速镜像兜底：优先走镜像，失败自动切换，最后直连，不挂梯子也能更新。\n5. 漫画阅读记住每话页数，退出重进回到上次看到的那一页。\n6. 订阅源面板可按数字字母排序，长按站点可置顶。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.5/wangchuan-1.7.5.apk",
+  "changelog": "1.7.5 更新：\n1. 漫画记住上次看到第几话第几页，打开自动续看。\n2. 电视设置新增「启动默认页面」，默认首页，可改直播/搜索/记录/追剧/收藏/音乐。\n3. 电视搜索左栏收窄，结果区更宽，排版更紧凑。\n（含 1.7.4 全部更新：直接播放入口补齐、配置管理置顶与 py 文件夹刷新、电视搜索两列横版卡、更新镜像兜底、订阅源排序置顶。）",
   "force": false,
-  "md5": "6b65b9e1fbb8293547279e647e3bbf96",
-  "size": 72333729,
-  "versionCode": 95,
-  "versionName": "1.7.4"
+  "md5": "2409e70a7ad629f68cccd3a3b1ad2abf",
+  "size": 72336357,
+  "versionCode": 96,
+  "versionName": "1.7.5"
 }
