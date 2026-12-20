@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.3/wangchuan-1.7.3.apk",
-  "changelog": "1.7.3 更新：\n1. 修复电视版搜索入口漏进手机版页面的问题：所有搜索入口（首页搜索、长按搜同名、记录、追剧、详情相关）统一走电视版搜索页（两列大卡+遥控焦点），遥控器可正常移动选择。\n2. 「关于」页面显示内部版本号（如 1.7.3 (94)），手机与电视两端一致。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.4/wangchuan-1.7.4.apk",
+  "changelog": "1.7.4 更新：\n1. 直接播放补齐全部入口：开启「直接播放不进详情页」后，记录、追剧、跨订阅重开等入口点片也直接起播；长按仍可进详情。\n2. 配置管理新增「置顶」和 py 文件夹「刷新」：长按选中一条源进入管理模式，可一键置顶；py 文件夹合集可刷新重扫原文件夹，新增的 py 自动进来。\n3. 电视搜索结果改为两列横版卡（海报在左、标题在右），一屏能看多行。\n4. 在线更新下载加加速镜像兜底：优先走镜像，失败自动切换，最后直连，不挂梯子也能更新。\n5. 漫画阅读记住每话页数，退出重进回到上次看到的那一页。\n6. 订阅源面板可按数字字母排序，长按站点可置顶。",
   "force": false,
-  "md5": "c796ff49c2baef8b60fc8f39ecf75e5b",
-  "size": 72327112,
-  "versionCode": 94,
-  "versionName": "1.7.3"
+  "md5": "6b65b9e1fbb8293547279e647e3bbf96",
+  "size": 72333729,
+  "versionCode": 95,
+  "versionName": "1.7.4"
 }
