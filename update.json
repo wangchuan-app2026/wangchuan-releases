@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.5/wangchuan-1.7.5.apk",
-  "changelog": "1.7.5 更新：\n1. 漫画记住上次看到第几话第几页，打开自动续看。\n2. 电视设置新增「启动默认页面」，默认首页，可改直播/搜索/记录/追剧/收藏/音乐。\n3. 电视搜索左栏收窄，结果区更宽，排版更紧凑。\n（含 1.7.4 全部更新：直接播放入口补齐、配置管理置顶与 py 文件夹刷新、电视搜索两列横版卡、更新镜像兜底、订阅源排序置顶。）",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.6/wangchuan-1.7.6.apk",
+  "changelog": "1.7.6 更新：\n修复漫画续看、站点置顶/排序、电视启动默认页面等设置记不住的问题（存储键未注册导致读不到）。",
   "force": false,
-  "md5": "2409e70a7ad629f68cccd3a3b1ad2abf",
-  "size": 72336357,
-  "versionCode": 96,
-  "versionName": "1.7.5"
+  "md5": "657c09d021eecbed1c153b2dc512e8cf",
+  "size": 72336373,
+  "versionCode": 97,
+  "versionName": "1.7.6"
 }
