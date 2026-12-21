@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.7.7/wangchuan-1.7.7.apk",
-  "changelog": "1.7.7 更新：\n1. 支持 CMS websites 订阅格式整条导入，JSON/XML 型采集站均可解析。\n2. 电视搜索按新版式重做：遥控键盘、历史/电视榜/电影榜、输入联想，结果页来源筛选加五列海报卡。\n3. 修复电视版选择项默认位置没有高光的问题。\n4. 修复字幕搜索设置重启后记不住的问题。",
+  "versionName": "1.8.0",
+  "versionCode": 101,
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.0/wangchuan-1.8.0.apk",
+  "changelog": "1.8.0 更新：\n1. 播放坏线路自动换线：线路播不出时自动切下一条，保留集数与进度；手机详情页与播放选集新增手动线路入口。\n2. 蝴蝶等接口「配置·中心」加载失败修复，宿主自动补齐配置。\n3. 在线下载提速并修复下载失败：并行连接提升、失败不再整集降单连接；哔哩等音视频分离 DASH 源可下载合并为 mp4；ClearKey/HLS 合法密钥流不再误报 DRM 不支持；已完成文件不再误报不存在。\n4. 手机「我的」页精简分组：常用/账号与同步/内容与插件/设置/关于；删除访问 GitHub 仓库入口。\n5. 阅读进入下方导航栏，偏好设置可隐藏。\n6. 首页分类右侧新增展开图标，点开全部分类网格快速选分类。",
   "force": false,
-  "md5": "94d45105defc74e3dc8f20f4f36efa82",
-  "size": 72339377,
-  "versionCode": 98,
-  "versionName": "1.7.7"
+  "size": 72702357,
+  "md5": "3a25d5e4a0bae04bec5c0deea15da1bf"
 }
