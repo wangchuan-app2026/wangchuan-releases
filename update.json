@@ -1,9 +1,9 @@
 {
-  "versionName": "1.8.0",
-  "versionCode": 101,
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.0/wangchuan-1.8.0.apk",
-  "changelog": "1.8.0 更新：\n1. 播放坏线路自动换线：线路播不出时自动切下一条，保留集数与进度；手机详情页与播放选集新增手动线路入口。\n2. 蝴蝶等接口「配置·中心」加载失败修复，宿主自动补齐配置。\n3. 在线下载提速并修复下载失败：并行连接提升、失败不再整集降单连接；哔哩等音视频分离 DASH 源可下载合并为 mp4；ClearKey/HLS 合法密钥流不再误报 DRM 不支持；已完成文件不再误报不存在。\n4. 手机「我的」页精简分组：常用/账号与同步/内容与插件/设置/关于；删除访问 GitHub 仓库入口。\n5. 阅读进入下方导航栏，偏好设置可隐藏。\n6. 首页分类右侧新增展开图标，点开全部分类网格快速选分类。",
+  "versionName": "1.8.1",
+  "versionCode": 105,
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.1/wangchuan-1.8.1.apk",
+  "changelog": "1.8.1 更新：\n1. 首页榜单站详情聚合多线路，坏线路自动切换。\n2. 网盘账号应用内登录修复：115 直达真登录页，夸克/UC 不再跳推广页。\n3. 修复播放黑屏、首页聚合线路卡获取播放信息、电视扫码推送第二次白屏、日志不记录。\n含 1.8.0 全部内容。",
   "force": false,
-  "size": 72702357,
-  "md5": "3a25d5e4a0bae04bec5c0deea15da1bf"
+  "size": 72879995,
+  "md5": "4f643ad8f95d7ee8e6e74c8e3c73b6f7"
 }
