@@ -1,9 +1,9 @@
 {
-  "versionName": "1.8.3.2",
-  "versionCode": 123,
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.2/wangchuan-1.8.3.2.apk",
-  "changelog": "1.8.3.2 更新（123）：\n1. 新增 py 文件刷新后首页立即出现，不用退出重进。\n2. 电视首页高光移到分类内容直接跟随切换，不用按 OK。\n3. 电视全仓焦点修复 7 处：详情/配置/资料库/直播/弹窗下键可选。\n4. 坚果云 WebDAV 备份同步：手机电视平板同步观看历史/追剧/收藏/进度。\n含 122 全部内容（语音增强、去广告、直播横屏换台、导出删后源、电视本地导入）。",
+  "versionName": "1.8.3.3",
+  "versionCode": 124,
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.3/wangchuan-1.8.3.3.apk",
+  "changelog": "1.8.3.3 更新（124）：\n1. 电视焦点修复：初始高光、高光移分类内容跟随、遥控可移右边接口换源。\n2. 在线更新多镜像并行提速。\n3. py源内搜索：可选单个源搜索。\n含123全部内容。",
   "force": false,
-  "size": 110361810,
-  "md5": "b100cac9207a6fd3769f07934556ca9c"
+  "size": 110371926,
+  "md5": "25e2ec4119d0a5f274a4c23fc2b28cff"
 }
