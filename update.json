@@ -1,9 +1,9 @@
 {
-  "versionName": "1.8.3",
-  "versionCode": 121,
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3/wangchuan-1.8.3.apk",
-  "changelog": "1.8.3 更新（121）：\n1. 轮播评分徽章回来：Emby 轮播重新显示评分徽章。\n2. 首页分类数量只显示真总数：源给了总数才显示数量，不再出现 18+ 这类已加载条数冒充总数。\n3. 直播收藏组点频道固定留在收藏组：从收藏组点频道播放后，列表不再跳回频道原分组。\n含 120 全部内容（封面徽章只显示分数、MPV 分辨率徽章、轮播评分行与简介、直播列表左弱右强、直播酷9式两栏、Emby 首页、直播分组密码开关等）。",
+  "versionName": "1.8.3.1",
+  "versionCode": 122,
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.1/wangchuan-1.8.3.1.apk",
+  "changelog": "1.8.3.1 更新（122）：\n1. 语音字幕免费增强：人声增强真正接入、翻译带前两句上下文、断句优化。\n2. 去广告：配置 m3u8 去广告正则生效，新增智能去广告开关（默认开）。\n3. 直播横屏换台：手机横屏左侧频道/线路/节目单面板，电视左右键换台。\n4. 导出删后 py 源到 Download。\n5. 电视播放下边菜单选不到修复。\n6. 电视本地配置文件选择：配置页本地导入点播/直播配置、py 与 Node 包。\n含 121 全部内容。",
   "force": false,
-  "size": 110305638,
-  "md5": "b8734debc679e9b8a190ed4be52ea22b"
+  "size": 110341414,
+  "md5": "17821071ad0362ff22e13f68875b2a02"
 }
