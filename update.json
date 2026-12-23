@@ -1,9 +1,9 @@
 {
-  "versionName": "1.8.3.1",
-  "versionCode": 122,
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.1/wangchuan-1.8.3.1.apk",
-  "changelog": "1.8.3.1 更新（122）：\n1. 语音字幕免费增强：人声增强真正接入、翻译带前两句上下文、断句优化。\n2. 去广告：配置 m3u8 去广告正则生效，新增智能去广告开关（默认开）。\n3. 直播横屏换台：手机横屏左侧频道/线路/节目单面板，电视左右键换台。\n4. 导出删后 py 源到 Download。\n5. 电视播放下边菜单选不到修复。\n6. 电视本地配置文件选择：配置页本地导入点播/直播配置、py 与 Node 包。\n含 121 全部内容。",
+  "versionName": "1.8.3.2",
+  "versionCode": 123,
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.2/wangchuan-1.8.3.2.apk",
+  "changelog": "1.8.3.2 更新（123）：\n1. 新增 py 文件刷新后首页立即出现，不用退出重进。\n2. 电视首页高光移到分类内容直接跟随切换，不用按 OK。\n3. 电视全仓焦点修复 7 处：详情/配置/资料库/直播/弹窗下键可选。\n4. 坚果云 WebDAV 备份同步：手机电视平板同步观看历史/追剧/收藏/进度。\n含 122 全部内容（语音增强、去广告、直播横屏换台、导出删后源、电视本地导入）。",
   "force": false,
-  "size": 110341414,
-  "md5": "17821071ad0362ff22e13f68875b2a02"
+  "size": 110361810,
+  "md5": "b100cac9207a6fd3769f07934556ca9c"
 }
