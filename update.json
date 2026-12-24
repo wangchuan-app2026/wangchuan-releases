@@ -1,9 +1,9 @@
 {
-  "versionName": "1.8.3.3",
-  "versionCode": 124,
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.3/wangchuan-1.8.3.3.apk",
-  "changelog": "1.8.3.3 更新（124）：\n1. 电视焦点修复：初始高光、高光移分类内容跟随、遥控可移右边接口换源。\n2. 在线更新多镜像并行提速。\n3. py源内搜索：可选单个源搜索。\n含123全部内容。",
+  "versionName": "1.8.3.4",
+  "versionCode": 125,
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.4/wangchuan-1.8.3.4.apk",
+  "changelog": "1.8.3.4 更新（125）：\n1. 电视弹窗默认焦点全量修复，焦点钉位滚动。\n2. 电视内置文件浏览器，可导入本地py源。\n3. 更新会话安装争取免弹窗，源名点进选源。\n4. 沉浸连刷上下划只切集，全屏手势优化，悬浮窗回全屏自动方向。\n含124全部内容。",
   "force": false,
-  "size": 110371926,
-  "md5": "25e2ec4119d0a5f274a4c23fc2b28cff"
+  "size": 110395526,
+  "md5": "f782423c16b030993d4f78e39133bb6c"
 }
