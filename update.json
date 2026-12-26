@@ -1,9 +1,7 @@
 {
-  "versionName": "1.8.3.4",
-  "versionCode": 125,
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.3.4/wangchuan-1.8.3.4.apk",
-  "changelog": "1.8.3.4 更新（125）：\n1. 电视弹窗默认焦点全量修复，焦点钉位滚动。\n2. 电视内置文件浏览器，可导入本地py源。\n3. 更新会话安装争取免弹窗，源名点进选源。\n4. 沉浸连刷上下划只切集，全屏手势优化，悬浮窗回全屏自动方向。\n含124全部内容。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.1/wangchuan-1.8.4.1.apk",
+  "changelog": "忘川 1.8.4.1：电视直播预览新增直播线路切换，点直播源/线路直接播放；全屏播放右上角常驻时钟，按OK显示片名集数、进度、分辨率、网速；配置导入默认选中并排最前，配置管理工具栏可滑动找回删除；短剧插件、音乐脚本支持批量导入；首页卡片动画；播放缓冲与换线超时优化，减少卡顿误跳集；日志自动清理。",
   "force": false,
-  "size": 110395526,
-  "md5": "f782423c16b030993d4f78e39133bb6c"
+  "versionCode": 128,
+  "versionName": "1.8.4.1"
 }
