@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.2/wangchuan-1.8.4.2.apk",
-  "changelog": "忘川 1.8.4.2：电视直播新增「跟随点播源」，直播线路只列直播配置、选中只标一个，点没有直播源的接口不再闪退；直播频道密码开关移到设置-播放设置，手机电视同步，关闭后不显示密码锁；分类弹层三列长名跑马灯；直播预览文字重叠修复；悬浮窗关闭停播；全屏常驻时钟，按OK显示片名集数、进度、分辨率、网速；配置导入默认选中排最前；短剧插件/音乐脚本批量导入，短剧订阅链接导入并加镜像兜底；搜索卡片加备注区分；在线更新多线程加速；日志恢复写入并自动清理；修复语音引擎、py源编码、平板快进误跳集。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.3/wangchuan-1.8.4.3.apk",
+  "changelog": "忘川 1.8.4.3：点播页新增最近观看（电视手机）；跳过片头片尾对视频生效，档位扩到120秒；起播更快；电视播放控制栏下键进按钮行；手机直播全屏选台面板避开返回按钮；修复播放器重复挂载闪退；电视直播跟随点播源、频道密码开关在播放设置。",
   "force": false,
-  "versionCode": 129,
-  "versionName": "1.8.4.2",
-  "size": 110343326,
-  "md5": "a4035032787fb6df15717d4b73a75f75"
+  "versionCode": 130,
+  "versionName": "1.8.4.3",
+  "size": 110347422,
+  "md5": "ee1c3f4495e21e86f8fcedd6c30b48d2"
 }
