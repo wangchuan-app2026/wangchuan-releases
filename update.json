@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.5/wangchuan-1.8.4.5.apk",
-  "changelog": "忘川 1.8.4.5：最近观看下键焦点修复；跳过片头片尾修复。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.7/wangchuan-1.8.4.7.apk",
+  "changelog": "忘川 1.8.4.7：平板自动下一集判定放宽；电视直播线路防闪退；电视设置日志入口；跳过片头片尾自定义分秒。",
   "force": false,
-  "versionCode": 132,
-  "versionName": "1.8.4.5",
-  "size": 110384286,
-  "md5": "c4184579f4f90fa866abc2b62468f80f"
+  "versionCode": 134,
+  "versionName": "1.8.4.7",
+  "size": 110347422,
+  "md5": "fe64c0014b432b37dcff0ee8e335996f"
 }
