@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.8/wangchuan-1.8.4.8.apk",
-  "changelog": "忘川 1.8.4.8：控制栏移动不消失；频道不自动换台；切源闪退修复。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.9/wangchuan-1.8.4.9.apk",
+  "changelog": "忘川 1.8.4.9：删弹幕设置，电视歌词可调。",
   "force": false,
-  "versionCode": 135,
-  "versionName": "1.8.4.8",
-  "size": 110355614,
-  "md5": "6f1e322d4ae0f102ab5884d5fe27e026"
+  "versionCode": 136,
+  "versionName": "1.8.4.9",
+  "size": 110359711,
+  "md5": "7e53862a0052d39e61765f3d896e78aa"
 }
