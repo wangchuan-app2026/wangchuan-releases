@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.4.9/wangchuan-1.8.4.9.apk",
-  "changelog": "忘川 1.8.4.9：删弹幕设置，电视歌词可调。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5/wangchuan-1.8.5.apk",
+  "changelog": "忘川 1.8.5：漫画防盗链图片修复、电视遥控上下翻页；卡片文字放大；关于页加入官方群组与频道链接并可点击；移除打包分发出处。",
   "force": false,
-  "versionCode": 136,
-  "versionName": "1.8.4.9",
+  "versionCode": 137,
+  "versionName": "1.8.5",
   "size": 110359711,
-  "md5": "7e53862a0052d39e61765f3d896e78aa"
+  "md5": "f4b00d4b8dd3f5acd054216d9e12a1b6"
 }
