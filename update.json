@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5/wangchuan-1.8.5.apk",
-  "changelog": "忘川 1.8.5：漫画防盗链图片修复、电视遥控上下翻页；卡片文字放大；关于页加入官方群组与频道链接并可点击；移除打包分发出处。",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5.1/wangchuan-1.8.5.1.apk",
+  "changelog": "1.8.5.1 更新：\n- 语音字幕人声降噪 GTCRN 接通：开启降噪且模型已下载时，识别前先降噪，失败自动回退原声\n- 修复播放设置页弹窗：颜色、字体等弹窗现在可正常弹出和关闭，弹窗改为栈式管理，返回/遮罩/焦点只由最上层处理",
   "force": false,
-  "versionCode": 137,
-  "versionName": "1.8.5",
-  "size": 110359711,
-  "md5": "f4b00d4b8dd3f5acd054216d9e12a1b6"
+  "md5": "763ba3f438d710102673e29042b79cd4",
+  "size": 110485043,
+  "versionCode": 138,
+  "versionName": "1.8.5.1"
 }
