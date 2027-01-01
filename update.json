@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5.1/wangchuan-1.8.5.1.apk",
-  "changelog": "1.8.5.1 更新：\n- 语音字幕人声降噪 GTCRN 接通：开启降噪且模型已下载时，识别前先降噪，失败自动回退原声\n- 修复播放设置页弹窗：颜色、字体等弹窗现在可正常弹出和关闭，弹窗改为栈式管理，返回/遮罩/焦点只由最上层处理",
+  "versionCode": 139,
+  "versionName": "1.8.5.2",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5.2/wangchuan-1.8.5.2.apk",
+  "size": 110489139,
+  "md5": "4af375cbdf4888b62e1d67be8fd247a9",
   "force": false,
-  "md5": "763ba3f438d710102673e29042b79cd4",
-  "size": 110485043,
-  "versionCode": 138,
-  "versionName": "1.8.5.1"
+  "changelog": "1.8.5.2 更新：\n- 手机端搜索站点支持按名称搜索过滤，站点多也能快速定位勾选\n- 修复电视有线连接时推送二维码地址取错 IP、手机扫码打不开的问题\n- 修复电视无系统文件管理器时导入本地文件打不开的问题，自动改用内置文件浏览器\n- 语音字幕人声降噪 GTCRN 接通：开启降噪且模型已下载时，识别前先降噪，失败自动回退原声\n- 修复播放设置页弹窗：颜色、字体等弹窗现在可正常弹出和关闭，弹窗改为栈式管理，返回/遮罩/焦点只由最上层处理"
 }
