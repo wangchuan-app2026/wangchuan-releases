@@ -1,9 +1,9 @@
 {
-  "versionCode": 140,
-  "versionName": "1.8.5.3",
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5.3/wangchuan-1.8.5.3.apk",
-  "size": 110501427,
-  "md5": "84b1a3c055cf8afce443415dfc128b40",
+  "versionCode": 141,
+  "versionName": "1.8.5.4",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5.4/wangchuan-1.8.5.4.apk",
+  "size": 110521907,
+  "md5": "47cbb486c84a23a75f8c47730989e95c",
   "force": false,
-  "changelog": "1.8.5.3 更新：\n- 跨订阅搜索：所有订阅源一起搜，不用再切源找片\n- 修复跨设备备份续播从本集开头播放的问题\n- 线路与选集显示片源大小，网盘源一目了然\n- 平板适配：首页/详情/搜索/设置等页面宽屏排布优化\n- 首页最近观看长按可删除或清空\n- 搜索站点列表可按名称过滤，快速找到站点\n- 音乐与点播跳片头片尾设置拆分，互不影响\n- 修复电视有线网络扫码推送进不去、电视无文件管理器时导入失败"
+  "changelog": "1.8.5.4 更新：\n- 搜片只搜当前线路，纯净线路不再搜出全量资源\n- 源管理可搜索所有线路的站点，点选直接切线路落到该站点；首页源弹窗只搜源内站点\n- 分类子分类显示：电视/手机/平板选中分类后列出子分类\n- 首页手感优化：卡片按压凹陷回弹、横滑更流畅、角标与最近观看位置显示\n- 线路与选集显示片源大小，平板适配，首页最近观看长按删除\n- 修复跨设备备份续播、电视扫码推送与文件管理器导入，音乐与点播跳片头拆分"
 }
