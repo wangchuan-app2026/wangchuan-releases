@@ -1,9 +1,9 @@
 {
-  "versionCode": 141,
-  "versionName": "1.8.5.4",
-  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5.4/wangchuan-1.8.5.4.apk",
-  "size": 110521907,
-  "md5": "47cbb486c84a23a75f8c47730989e95c",
+  "versionCode": 142,
+  "versionName": "1.8.5.5",
+  "apkUrl": "https://github.com/wangchuan-app2026/wangchuan-releases/releases/download/v1.8.5.5/wangchuan-1.8.5.5.apk",
+  "size": 110562867,
+  "md5": "cbde066d403e0b8b23d8fb735ef3ad55",
   "force": false,
-  "changelog": "1.8.5.4 更新：\n- 搜片只搜当前线路，纯净线路不再搜出全量资源\n- 源管理可搜索所有线路的站点，点选直接切线路落到该站点；首页源弹窗只搜源内站点\n- 分类子分类显示：电视/手机/平板选中分类后列出子分类\n- 首页手感优化：卡片按压凹陷回弹、横滑更流畅、角标与最近观看位置显示\n- 线路与选集显示片源大小，平板适配，首页最近观看长按删除\n- 修复跨设备备份续播、电视扫码推送与文件管理器导入，音乐与点播跳片头拆分"
+  "changelog": "1.8.5.5 更新：\n- 电视网盘账号扫码填写：每行扫码，手机填 CK 直接同步到电视\n- 应用密码锁（默认关闭）：偏好设置开启，4-6 位 PIN，冷启动锁定\n- 卡片大小调节 80%-130%，首页与分类列表列数联动\n- 最近观看跟随记录隐藏，电视焦点一次落到最近观看，卡片标题加大\n- 长按卡片弹窗三端移除，手机平板按压凹陷加强\n- 修复手动下一集继承上一集播放位置\n- 小说插件进入阅读书源，书源多选/批量删除"
 }
